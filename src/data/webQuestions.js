@@ -1,0 +1,86 @@
+import { buildQuestionSet } from './questionFactory'
+
+const templates = [
+  {
+    type: 'single',
+    prompt: 'Web Development: Which protocol secures data in transit?',
+    options: ['HTTPS', 'FTP', 'SMTP', 'TELNET'],
+    answer: 'HTTPS',
+    explanation: 'HTTPS encrypts traffic with TLS.',
+    difficulty: 'Easy',
+  },
+  {
+    type: 'multiple',
+    prompt: 'Select the principles of accessible web interfaces.',
+    options: ['Keyboard support', 'Semantic headings', 'Low contrast text', 'Alt text for images'],
+    answer: ['Keyboard support', 'Semantic headings', 'Alt text for images'],
+    explanation: 'Accessibility relies on semantics, keyboard access, and non-visual support.',
+    difficulty: 'Medium',
+  },
+  {
+    type: 'truefalse',
+    prompt: 'CSS Flexbox is primarily one-dimensional layout system.',
+    options: ['True', 'False'],
+    answer: 'True',
+    explanation: 'Flexbox handles either rows or columns along one axis.',
+    difficulty: 'Easy',
+  },
+  {
+    type: 'fill',
+    prompt: 'Fill in the blank: The HTML element for the largest heading is _____.',
+    options: ['h1', 'header', 'title', 'section'],
+    answer: 'h1',
+    explanation: 'h1 is the top-level semantic heading element.',
+    difficulty: 'Easy',
+  },
+  {
+    type: 'single',
+    prompt: 'Which CSS unit is relative to the root font size?',
+    options: ['rem', 'px', '%', 'vh'],
+    answer: 'rem',
+    explanation: 'rem is based on the root element font size.',
+    difficulty: 'Easy',
+  },
+  {
+    type: 'single',
+    prompt: 'Which browser API stores data locally without sending it to the server?',
+    options: ['localStorage', 'Fetch API', 'Canvas', 'WebGL'],
+    answer: 'localStorage',
+    explanation: 'localStorage persists key-value data in the browser.',
+    difficulty: 'Medium',
+  },
+  {
+    type: 'multiple',
+    prompt: 'Select the techniques that improve performance on the web.',
+    options: ['Lazy loading', 'Image compression', 'Inline all scripts', 'Caching'],
+    answer: ['Lazy loading', 'Image compression', 'Caching'],
+    explanation: 'These techniques reduce payload and improve perceived speed.',
+    difficulty: 'Medium',
+  },
+  {
+    type: 'single',
+    prompt: 'Which meta tag is commonly used to support responsive layouts?',
+    options: ['viewport', 'charset', 'author', 'refresh'],
+    answer: 'viewport',
+    explanation: 'The viewport meta tag controls mobile scaling and layout width.',
+    difficulty: 'Easy',
+  },
+  {
+    type: 'truefalse',
+    prompt: 'Semantic HTML improves screen reader navigation.',
+    options: ['True', 'False'],
+    answer: 'True',
+    explanation: 'Semantics give assistive technologies meaningful structure.',
+    difficulty: 'Easy',
+  },
+  {
+    type: 'fill',
+    prompt: 'Fill in the blank: The CSS property that controls element transparency is _____.',
+    options: ['opacity', 'display', 'z-index', 'overflow'],
+    answer: 'opacity',
+    explanation: 'opacity adjusts element transparency levels.',
+    difficulty: 'Easy',
+  },
+]
+
+export default buildQuestionSet('web', templates)

@@ -1,0 +1,86 @@
+import { buildQuestionSet } from './questionFactory'
+
+const templates = [
+  {
+    type: 'single',
+    prompt: 'Aptitude: What is 18% of 200?',
+    options: ['36', '24', '18', '28'],
+    answer: '36',
+    explanation: '200 multiplied by 0.18 equals 36.',
+    difficulty: 'Easy',
+  },
+  {
+    type: 'multiple',
+    prompt: 'Select the numbers that are prime.',
+    options: ['2', '9', '11', '15'],
+    answer: ['2', '11'],
+    explanation: '2 and 11 have exactly two factors.',
+    difficulty: 'Easy',
+  },
+  {
+    type: 'truefalse',
+    prompt: 'A train traveling faster than another will always arrive earlier.',
+    options: ['True', 'False'],
+    answer: 'False',
+    explanation: 'Distance, stops, and route matter in addition to speed.',
+    difficulty: 'Medium',
+  },
+  {
+    type: 'fill',
+    prompt: 'Fill in the blank: The average of 10, 20, and 30 is _____.',
+    options: ['20', '15', '25', '30'],
+    answer: '20',
+    explanation: 'The sum is 60 and 60 divided by 3 is 20.',
+    difficulty: 'Easy',
+  },
+  {
+    type: 'single',
+    prompt: 'A person walks 5 km east and 12 km north. What is the displacement?',
+    options: ['13 km', '17 km', '7 km', '8 km'],
+    answer: '13 km',
+    explanation: 'Use the Pythagorean theorem: sqrt(5^2 + 12^2) = 13.',
+    difficulty: 'Medium',
+  },
+  {
+    type: 'single',
+    prompt: 'What is the next number in the series 2, 6, 12, 20, 30, ? ',
+    options: ['42', '40', '44', '48'],
+    answer: '42',
+    explanation: 'The differences increase by 2 each time: 4, 6, 8, 10, 12.',
+    difficulty: 'Medium',
+  },
+  {
+    type: 'multiple',
+    prompt: 'Select the items that are units of time.',
+    options: ['Second', 'Meter', 'Minute', 'Hour'],
+    answer: ['Second', 'Minute', 'Hour'],
+    explanation: 'These are standard time units.',
+    difficulty: 'Easy',
+  },
+  {
+    type: 'single',
+    prompt: 'If 8 workers complete a task in 12 days, how long will 12 workers take assuming equal efficiency?',
+    options: ['8 days', '10 days', '12 days', '6 days'],
+    answer: '8 days',
+    explanation: 'Work is inversely proportional to the number of workers.',
+    difficulty: 'Medium',
+  },
+  {
+    type: 'truefalse',
+    prompt: 'The number 1 is a prime number.',
+    options: ['True', 'False'],
+    answer: 'False',
+    explanation: 'A prime number has exactly two distinct positive divisors.',
+    difficulty: 'Easy',
+  },
+  {
+    type: 'fill',
+    prompt: 'Fill in the blank: The ratio 3:6 simplifies to _____.',
+    options: ['1:2', '2:3', '3:6', '1:3'],
+    answer: '1:2',
+    explanation: 'Divide both terms by 3.',
+    difficulty: 'Easy',
+  },
+]
+
+export default buildQuestionSet('aptitude', templates)

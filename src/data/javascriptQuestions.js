@@ -1,0 +1,86 @@
+import { buildQuestionSet } from './questionFactory'
+
+const templates = [
+  {
+    type: 'single',
+    prompt: 'JavaScript: Which keyword declares a block-scoped variable?',
+    options: ['let', 'var', 'static', 'constantly'],
+    answer: 'let',
+    explanation: 'let and const are block-scoped; var is function-scoped.',
+    difficulty: 'Easy',
+  },
+  {
+    type: 'multiple',
+    prompt: 'Select the values that are falsy in JavaScript.',
+    options: ['0', '[]', "''", 'null'],
+    answer: ['0', "''", 'null'],
+    explanation: 'Empty arrays are truthy; 0, empty string, and null are falsy.',
+    difficulty: 'Easy',
+  },
+  {
+    type: 'truefalse',
+    prompt: 'Promises can be chained with then and catch.',
+    options: ['True', 'False'],
+    answer: 'True',
+    explanation: 'Promise chaining is a core async pattern in JavaScript.',
+    difficulty: 'Easy',
+  },
+  {
+    type: 'fill',
+    prompt: 'Fill in the blank: The operator used for strict equality is _____.',
+    options: ['===', '==', '=', '!=='],
+    answer: '===',
+    explanation: 'Strict equality compares value and type.',
+    difficulty: 'Easy',
+  },
+  {
+    type: 'single',
+    prompt: 'Which method creates a new array by transforming each element?',
+    options: ['map', 'filter', 'reduce', 'splice'],
+    answer: 'map',
+    explanation: 'map returns a new array by applying a function to each element.',
+    difficulty: 'Easy',
+  },
+  {
+    type: 'single',
+    prompt: 'What does async function implicitly return?',
+    options: ['A Promise', 'A string', 'undefined', 'A callback'],
+    answer: 'A Promise',
+    explanation: 'async functions always return a promise.',
+    difficulty: 'Medium',
+  },
+  {
+    type: 'multiple',
+    prompt: 'Select the array methods that do not mutate the original array.',
+    options: ['map', 'filter', 'push', 'slice'],
+    answer: ['map', 'filter', 'slice'],
+    explanation: 'These methods create new arrays instead of mutating the source array.',
+    difficulty: 'Medium',
+  },
+  {
+    type: 'single',
+    prompt: 'Which feature allows a function to access variables from its lexical scope after the outer function returns?',
+    options: ['Closure', 'Hoisting', 'Prototype', 'Destructuring'],
+    answer: 'Closure',
+    explanation: 'Closures preserve access to lexical scope.',
+    difficulty: 'Medium',
+  },
+  {
+    type: 'truefalse',
+    prompt: 'The this keyword always points to the global object in JavaScript.',
+    options: ['True', 'False'],
+    answer: 'False',
+    explanation: 'this depends on call-site, strict mode, and function type.',
+    difficulty: 'Medium',
+  },
+  {
+    type: 'fill',
+    prompt: 'Fill in the blank: The browser API used to schedule work on the next animation frame is _____.',
+    options: ['requestAnimationFrame', 'setTimeout', 'setInterval', 'queueMicrotask'],
+    answer: 'requestAnimationFrame',
+    explanation: 'requestAnimationFrame is synced to the browser paint cycle.',
+    difficulty: 'Advanced',
+  },
+]
+
+export default buildQuestionSet('javascript', templates)

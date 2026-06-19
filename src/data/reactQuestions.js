@@ -1,0 +1,86 @@
+import { buildQuestionSet } from './questionFactory'
+
+const templates = [
+  {
+    type: 'single',
+    prompt: ({ round }) => `React Round ${round}: Which hook is primarily used for side effects?`,
+    options: ['useEffect', 'useState', 'useReducer', 'useRef'],
+    answer: 'useEffect',
+    explanation: 'useEffect runs side effects after the render phase.',
+    difficulty: 'Easy',
+  },
+  {
+    type: 'multiple',
+    prompt: ({ round }) => `React Round ${round}: Select the statements that help prevent unnecessary re-renders.`,
+    options: ['React.memo', 'Stable keys', 'Inline state mutation', 'useMemo'],
+    answer: ['React.memo', 'Stable keys', 'useMemo'],
+    explanation: 'Memoization and stable identity reduce avoidable renders.',
+    difficulty: 'Medium',
+  },
+  {
+    type: 'truefalse',
+    prompt: 'React components can return fragments without an extra wrapper element.',
+    options: ['True', 'False'],
+    answer: 'True',
+    explanation: 'Fragments let components render sibling nodes without extra DOM clutter.',
+    difficulty: 'Easy',
+  },
+  {
+    type: 'fill',
+    prompt: 'Fill in the blank: The hook used to preserve mutable values across renders is _____.',
+    options: ['useRef', 'useMemo', 'useCallback', 'useTransition'],
+    answer: 'useRef',
+    explanation: 'useRef keeps a persistent object with a current property.',
+    difficulty: 'Medium',
+  },
+  {
+    type: 'single',
+    prompt: 'Which concept prevents props from being passed through many layers of components?',
+    options: ['Context', 'Portals', 'Hydration', 'Suspense'],
+    answer: 'Context',
+    explanation: 'Context shares values without manual prop drilling.',
+    difficulty: 'Easy',
+  },
+  {
+    type: 'single',
+    prompt: 'Which hook memoizes a callback function?',
+    options: ['useCallback', 'useMemo', 'useEffect', 'useLayoutEffect'],
+    answer: 'useCallback',
+    explanation: 'useCallback returns a memoized function reference.',
+    difficulty: 'Medium',
+  },
+  {
+    type: 'multiple',
+    prompt: 'Select the valid features of JSX.',
+    options: ['Write HTML-like syntax', 'Use className instead of class', 'Require string-only attributes', 'Can embed JavaScript expressions'],
+    answer: ['Write HTML-like syntax', 'Use className instead of class', 'Can embed JavaScript expressions'],
+    explanation: 'JSX mixes markup and JavaScript expressions with React conventions.',
+    difficulty: 'Easy',
+  },
+  {
+    type: 'single',
+    prompt: 'Which API is best for deriving expensive computed data from props or state?',
+    options: ['useMemo', 'useState', 'useId', 'useSyncExternalStore'],
+    answer: 'useMemo',
+    explanation: 'useMemo caches expensive derived values until dependencies change.',
+    difficulty: 'Medium',
+  },
+  {
+    type: 'truefalse',
+    prompt: 'Controlled inputs are usually driven by component state.',
+    options: ['True', 'False'],
+    answer: 'True',
+    explanation: 'The input value is controlled by React state in a controlled form.',
+    difficulty: 'Easy',
+  },
+  {
+    type: 'fill',
+    prompt: 'Fill in the blank: The React hook for local component state is _____.',
+    options: ['useState', 'useEffect', 'useRef', 'useMemo'],
+    answer: 'useState',
+    explanation: 'useState stores local state in function components.',
+    difficulty: 'Easy',
+  },
+]
+
+export default buildQuestionSet('react', templates)

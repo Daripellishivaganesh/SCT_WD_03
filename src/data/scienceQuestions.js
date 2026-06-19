@@ -1,0 +1,86 @@
+import { buildQuestionSet } from './questionFactory'
+
+const templates = [
+  {
+    type: 'single',
+    prompt: 'Science: What is the chemical symbol for water?',
+    options: ['H2O', 'CO2', 'NaCl', 'O2'],
+    answer: 'H2O',
+    explanation: 'Water is composed of two hydrogen atoms and one oxygen atom.',
+    difficulty: 'Easy',
+  },
+  {
+    type: 'multiple',
+    prompt: 'Select the states of matter commonly taught in basic science.',
+    options: ['Solid', 'Liquid', 'Gas', 'Lightning'],
+    answer: ['Solid', 'Liquid', 'Gas'],
+    explanation: 'These are the standard classical states of matter.',
+    difficulty: 'Easy',
+  },
+  {
+    type: 'truefalse',
+    prompt: 'The Earth revolves around the Sun.',
+    options: ['True', 'False'],
+    answer: 'True',
+    explanation: 'Earth orbits the Sun once per year.',
+    difficulty: 'Easy',
+  },
+  {
+    type: 'fill',
+    prompt: 'Fill in the blank: The center of an atom is called the _____.',
+    options: ['nucleus', 'orbit', 'electron cloud', 'shell'],
+    answer: 'nucleus',
+    explanation: 'The nucleus contains protons and neutrons.',
+    difficulty: 'Easy',
+  },
+  {
+    type: 'single',
+    prompt: 'Which organ pumps blood through the human body?',
+    options: ['Heart', 'Lung', 'Kidney', 'Liver'],
+    answer: 'Heart',
+    explanation: 'The heart circulates blood across the body.',
+    difficulty: 'Easy',
+  },
+  {
+    type: 'single',
+    prompt: 'Which phenomenon explains why objects fall toward Earth?',
+    options: ['Gravity', 'Refraction', 'Evaporation', 'Conduction'],
+    answer: 'Gravity',
+    explanation: 'Gravity is the force that attracts masses toward one another.',
+    difficulty: 'Easy',
+  },
+  {
+    type: 'multiple',
+    prompt: 'Select the renewable energy sources.',
+    options: ['Solar', 'Wind', 'Coal', 'Hydropower'],
+    answer: ['Solar', 'Wind', 'Hydropower'],
+    explanation: 'Renewables replenish naturally.',
+    difficulty: 'Medium',
+  },
+  {
+    type: 'single',
+    prompt: 'What is the approximate speed of light in vacuum?',
+    options: ['300,000 km/s', '150,000 km/s', '30,000 km/s', '3,000 km/s'],
+    answer: '300,000 km/s',
+    explanation: 'The speed of light is roughly 299,792 km/s.',
+    difficulty: 'Medium',
+  },
+  {
+    type: 'truefalse',
+    prompt: 'Photosynthesis releases oxygen as a by-product.',
+    options: ['True', 'False'],
+    answer: 'True',
+    explanation: 'Plants release oxygen when converting light into chemical energy.',
+    difficulty: 'Easy',
+  },
+  {
+    type: 'fill',
+    prompt: 'Fill in the blank: The planet known as the Red Planet is _____.',
+    options: ['Mars', 'Venus', 'Jupiter', 'Mercury'],
+    answer: 'Mars',
+    explanation: 'Mars appears reddish due to iron oxide on its surface.',
+    difficulty: 'Easy',
+  },
+]
+
+export default buildQuestionSet('science', templates)

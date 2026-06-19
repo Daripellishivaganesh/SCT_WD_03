@@ -1,0 +1,86 @@
+import { buildQuestionSet } from './questionFactory'
+
+const templates = [
+  {
+    type: 'single',
+    prompt: 'General Knowledge: What is the capital of France?',
+    options: ['Paris', 'Rome', 'Berlin', 'Madrid'],
+    answer: 'Paris',
+    explanation: 'Paris is the capital and most populous city of France.',
+    difficulty: 'Easy',
+  },
+  {
+    type: 'multiple',
+    prompt: 'Select the continents.',
+    options: ['Asia', 'Arctic', 'Europe', 'Africa'],
+    answer: ['Asia', 'Europe', 'Africa'],
+    explanation: 'Asia, Europe, and Africa are continents; the Arctic is a region.',
+    difficulty: 'Easy',
+  },
+  {
+    type: 'truefalse',
+    prompt: 'The United Nations was founded after World War II.',
+    options: ['True', 'False'],
+    answer: 'True',
+    explanation: 'The UN was established in 1945.',
+    difficulty: 'Easy',
+  },
+  {
+    type: 'fill',
+    prompt: 'Fill in the blank: The largest ocean on Earth is the _____.',
+    options: ['Pacific Ocean', 'Atlantic Ocean', 'Indian Ocean', 'Arctic Ocean'],
+    answer: 'Pacific Ocean',
+    explanation: 'The Pacific is the largest and deepest ocean.',
+    difficulty: 'Easy',
+  },
+  {
+    type: 'single',
+    prompt: 'Which currency is used in Japan?',
+    options: ['Yen', 'Won', 'Dollar', 'Euro'],
+    answer: 'Yen',
+    explanation: 'Japan uses the Japanese yen.',
+    difficulty: 'Easy',
+  },
+  {
+    type: 'single',
+    prompt: 'How many players are there in a football team on the field?',
+    options: ['11', '9', '7', '10'],
+    answer: '11',
+    explanation: 'A football/soccer team fields 11 players.',
+    difficulty: 'Easy',
+  },
+  {
+    type: 'multiple',
+    prompt: 'Select the popular world heritage-type landmarks.',
+    options: ['Taj Mahal', 'Great Wall of China', 'Mount Everest', 'Eiffel Tower'],
+    answer: ['Taj Mahal', 'Great Wall of China', 'Eiffel Tower'],
+    explanation: 'These are globally recognized landmarks and heritage sites.',
+    difficulty: 'Medium',
+  },
+  {
+    type: 'single',
+    prompt: 'Which month is leap day generally associated with?',
+    options: ['February', 'April', 'June', 'December'],
+    answer: 'February',
+    explanation: 'Leap day is added to February in leap years.',
+    difficulty: 'Easy',
+  },
+  {
+    type: 'truefalse',
+    prompt: 'The Amazon River is longer than the Nile River.',
+    options: ['True', 'False'],
+    answer: 'False',
+    explanation: 'The Nile is commonly recognized as the longer river.',
+    difficulty: 'Medium',
+  },
+  {
+    type: 'fill',
+    prompt: 'Fill in the blank: The Nobel Prize is named after Alfred _____.',
+    options: ['Nobel', 'Newton', 'Curie', 'Darwin'],
+    answer: 'Nobel',
+    explanation: 'Alfred Nobel founded the prize endowment.',
+    difficulty: 'Easy',
+  },
+]
+
+export default buildQuestionSet('gk', templates)
