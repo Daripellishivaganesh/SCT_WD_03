@@ -4,7 +4,7 @@ export default function Footer() {
       <div>
         <strong>SkillQuest</strong>
         <p>Your personal playground for interactive trivia, skill assessments, and persistent learning tracking.</p>
-        <span className="footer-credit">Developed by Deepak Botla</span>
+        <span className="footer-credit">Developed by shivaganesh</span>
       </div>
     </footer>
   )

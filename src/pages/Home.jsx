@@ -25,7 +25,7 @@ export default function Home() {
       <section className="hero-grid">
         <motion.div initial={{ opacity: 0, y: 24 }} animate={{ opacity: 1, y: 0 }} className="hero-copy">
           <span className="eyebrow"><FaWandSparkles /> SkillQuest</span>
-          <h1>Unleash Your Potential with Gamified Challenges.</h1>
+          <h1>Unleash Your <span className="text-gradient">Potential</span> with <span className="text-gradient">Gamified Challenges</span>.</h1>
           <p>
             Master tech and science topics, unlock unique achievement milestones, bookmark challenging queries, and monitor your score progress in real-time.
           </p>

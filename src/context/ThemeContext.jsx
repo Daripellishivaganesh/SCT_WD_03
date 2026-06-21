@@ -2,7 +2,7 @@ import { createContext, useContext, useEffect, useMemo } from 'react'
 import { useLocalStorage } from '../hooks/useLocalStorage'
 
 const defaultPreferences = {
-  themeMode: 'dark',
+  themeMode: 'system',
   highContrast: false,
   muted: false,
   notifications: true,

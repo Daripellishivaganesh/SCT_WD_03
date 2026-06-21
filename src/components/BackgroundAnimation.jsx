@@ -25,11 +25,11 @@ export default function BackgroundAnimation() {
       particles = []
 
       const colors = [
-        [124, 92, 255],   // Purple
-        [18, 182, 215],   // Cyan
-        [236, 72, 153],   // Pink
-        [81, 96, 243],    // Indigo
-        [16, 185, 129],   // Emerald (subtle)
+        [59, 130, 246],   // Blue
+        [6, 182, 212],    // Cyan
+        [16, 185, 129],   // Emerald
+        [99, 102, 241],   // Indigo
+        [6, 182, 212],    // Cyan (repeat for variation)
       ]
 
       for (let i = 0; i < blobCount; i++) {
@@ -129,7 +129,7 @@ export default function BackgroundAnimation() {
         const gridSpacing = 80
         const shimmerAlpha = 0.022 + Math.sin(time * 0.8) * 0.008
 
-        ctx.strokeStyle = `rgba(124, 92, 255, ${shimmerAlpha})`
+        ctx.strokeStyle = `rgba(59, 130, 246, ${shimmerAlpha})`
         ctx.lineWidth = 0.5
 
         for (let x = (time * 12) % gridSpacing; x < canvas.width; x += gridSpacing) {
